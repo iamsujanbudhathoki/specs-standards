@@ -9,6 +9,7 @@ Read `AGENTS.md` first. Then read the standards relevant to the task.
 | `antd.md` | Ant Design component selection, forms, tables, theme, styling |
 | `tailwind.md` | Utility-class conventions, responsive design, tokens, class composition |
 | `frontend-design-system.md` | Design system audit, centralized tokens, typography, visual quality |
+| `frontend-design-system-audit-directive.md` | Agent Director directive for comprehensive frontend design system transformation and audit |
 | `data-and-api.md` | API contracts, schemas, query/mutation data flow, validation |
 | `errors-and-states.md` | Loading, empty, error, success, and user feedback |
 | `testing-and-quality.md` | Tests, lint, type checks, accessibility, completion criteria |
