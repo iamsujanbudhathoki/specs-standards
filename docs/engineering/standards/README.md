@@ -8,6 +8,7 @@ Read `AGENTS.md` first. Then read the standards relevant to the task.
 | `tanstack.md` | Rules for TanStack libraries actually installed in this repository |
 | `antd.md` | Ant Design component selection, forms, tables, theme, styling |
 | `tailwind.md` | Utility-class conventions, responsive design, tokens, class composition |
+| `frontend-design-system.md` | Design system audit, centralized tokens, typography, visual quality |
 | `data-and-api.md` | API contracts, schemas, query/mutation data flow, validation |
 | `errors-and-states.md` | Loading, empty, error, success, and user feedback |
 | `testing-and-quality.md` | Tests, lint, type checks, accessibility, completion criteria |
